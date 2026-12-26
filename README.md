@@ -10,4 +10,4 @@ https://github.com/11Sahar11/tvlevy-download/raw/main/TVLevy.apk
 
 בטלוויזיה: אפליקציית **Downloader** ← הקוד המספרי או הקישור ← Go ← Install.
 
-גרסה נוכחית: 2.0.144
+גרסה נוכחית: 2.0.147
