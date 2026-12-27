@@ -10,6 +10,6 @@ https://github.com/11Sahar11/tvlevy-download/raw/main/TVLevy.apk
 
 בטלוויזיה: אפליקציית **Downloader** ← הקוד המספרי או הקישור ← Go ← Install.
 
-גרסה נוכחית: 3.0.161
+גרסה נוכחית: 3.0.166
 
 קוד השרת הביתי (`tvlevy-server.tar.gz`): שרתים קיימים מתעדכנים ממנו לבד. גרסת שרת: 0.8.2
