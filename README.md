@@ -12,4 +12,4 @@ https://github.com/11Sahar11/tvlevy-download/raw/main/TVLevy.apk
 
 גרסה נוכחית: 3.0.166
 
-קוד השרת הביתי (`tvlevy-server.tar.gz`): שרתים קיימים מתעדכנים ממנו לבד. גרסת שרת: 0.8.3
+קוד השרת הביתי (`tvlevy-server.tar.gz`): שרתים קיימים מתעדכנים ממנו לבד. גרסת שרת: 0.8.4
